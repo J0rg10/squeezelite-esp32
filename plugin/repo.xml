@@ -1,17 +1,17 @@
 <?xml version='1.0' standalone='yes'?>
 <extensions>
   <plugins>
-    <plugin version="0.501" name="SqueezeESP32" minTarget="7.9" maxTarget="*">
-      <link>https://github.com/sle118/squeezelite-esp32</link>
+    <plugin version="0.501" name="SqueezeESP32_legacy" minTarget="7.9" maxTarget="*">
+      <link>https://github.com/J0rg10/squeezelite-esp32</link>
       <creator>Philippe</creator>
       <sha>842ee0f7b8ccaf2e6df4a741565068f9e4c7a27e</sha>
-      <email>philippe_44@outlook.com</email>
-      <desc lang="EN">SqueezeESP32 additional player id (100/101)</desc>
-      <url>http://raw.githubusercontent.com/sle118/squeezelite-esp32/master-v4.3/plugin/SqueezeESP32.zip</url>
+      <email>janedoe@example.com</email>
+      <desc lang="EN">AddP32 additional player id (100/101)</desc>
+      <url>https://raw.githubusercontent.com/J0rg10/squeezelite-esp32/refs/heads/v501/plugin/SqueezeESP32.zip</url>
       <title lang="EN">SqueezeESP32</title>
     </plugin>
   </plugins>
   <details>
-    <title lang="EN">SqueezeESP32 related plugins</title>
+    <title lang="EN">SqueezeESP32 bis related plugins</title>
   </details>
 </extensions>
